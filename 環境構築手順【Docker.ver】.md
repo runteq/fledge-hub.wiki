@@ -6,7 +6,7 @@ $ docker-compose run --rm web bundle exec rails db:migrate
 $ docker-compose up -d
 ```
 
-####　イメージを再構築したい場合
+#### イメージを再構築したい場合
 ```
 $ docker-compose build --no-cache
 ```
